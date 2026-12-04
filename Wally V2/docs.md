@@ -1,6 +1,6 @@
 # Wally v2 — UI Template
 
-> Lightweight Roblox UI library template.  
+> Easy Roblox UI library template.  
 > Лёгкий шаблон UI-библиотеки для Roblox.
 
 ---
