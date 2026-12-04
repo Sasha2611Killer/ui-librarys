@@ -1060,4 +1060,4 @@ local defaults; do
     end)
 end
 
-return libraryc
+return library
