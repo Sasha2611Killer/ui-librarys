@@ -8,13 +8,7 @@
 ## Table of Contents / Содержание
 
 - [Full Template / Полный шаблон](#full-template--полный-шаблон)
-- [Components / Компоненты](#components--компоненты)
-- [Programmatic Control / Управление из кода](#programmatic-control--управление-из-кода)
-- [Flags / Флаги](#flags--флаги)
-- [Hotkeys / Горячие клавиши](#hotkeys--горячие-клавиши)
-- [Notes / Примечания](#notes--примечания)
-- [License / Лицензия](#license--лицензия)
-
+- [Source / Сурс](source.lua)
 ---
 
 ## Full Template / Полный шаблон
