@@ -1,3 +1,25 @@
+# Wally v2 — UI Template
+
+> Lightweight Roblox UI library template.  
+> Лёгкий шаблон UI-библиотеки для Roblox.
+
+---
+
+## Table of Contents / Содержание
+
+- [Full Template / Полный шаблон](#full-template--полный-шаблон)
+- [Components / Компоненты](#components--компоненты)
+- [Programmatic Control / Управление из кода](#programmatic-control--управление-из-кода)
+- [Flags / Флаги](#flags--флаги)
+- [Hotkeys / Горячие клавиши](#hotkeys--горячие-клавиши)
+- [Notes / Примечания](#notes--примечания)
+- [License / Лицензия](#license--лицензия)
+
+---
+
+## Full Template / Полный шаблон
+
+```lua
 --[[
     Wally v2 — UI Template
     Toggle all windows: RightControl / Показать-скрыть окна: RightControl
