@@ -204,4 +204,4 @@ Window.flags.my_bind       -- Enum.KeyCode / UserInputType
 ## License / Лицензия
 
 MIT — free to use, modify and share.  
-MIT — свободно использовать, изменять и распространять.
+MIT — используйте как угодно.
